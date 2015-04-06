@@ -7,6 +7,7 @@ Thanks for coming to Slithering Into Elasticsearch!
    It's important to have at least version 7 (also known, in a feat of artistic versioning, as 1.7). If you run `java -version` at the command line and get back something like like 'java version "1.7.0_65"', you're golden.
    * Mac users: First, proceed to installing elasticsearch, below. If you're fortunate, OS X will offer to install Java for you when you try to run it. The Apple-provided Java 7 works well. However, the most recent OSes don't include Java, so you're stuck [downloading it from Oracle's site](https://www.java.com/en/download/mac_download.jsp?locale-=en). Be sure to deselect the Ask.com adware they prompt you to install.
    * Linux users: openjdk is fine. It's what I use in production.
+   * [Windows users](https://www.java.com/en/download/)
 
 2. Install elasticsearch 1.4 or greater. (1.5.0 is still a little bleeding-edge for me.)
 
