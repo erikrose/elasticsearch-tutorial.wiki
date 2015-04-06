@@ -9,7 +9,7 @@ Thanks for coming to Slithering Into Elasticsearch!
    * Linux users: openjdk is fine. It's what I use in production.
    * [Windows users](https://www.java.com/en/download/)
 
-2. Install elasticsearch 1.4 or greater. (1.5.0 is still a little bleeding-edge for me.)
+2. Install elasticsearch 1.4 or greater. (1.5.0 is still a little bleeding-edge for me, but it will work in class.)
 
    At https://www.elastic.co/downloads/past-releases/elasticsearch-1-4-4, the download links are subtlly hidden at the top of the page; just search for "zip".
 
