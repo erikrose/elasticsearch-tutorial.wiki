@@ -11,7 +11,7 @@ Thanks for coming to Slithering Into Elasticsearch!
 
 2. Install elasticsearch 1.4 or greater. (1.5.0 is still a little bleeding-edge for me, but it will work in class.)
 
-   At https://www.elastic.co/downloads/past-releases/elasticsearch-1-4-4, the download links are subtlly hidden at the top of the page; just search for "zip".
+   At https://www.elastic.co/downloads/past-releases/elasticsearch-1-4-4, the download links are subtly hidden at the top of the page; just search for "zip".
 
 3. Make sure it runs.
    * Windows users: Run `bin\elasticsearch.bat` out of the archive you just downloaded.
@@ -19,7 +19,7 @@ Thanks for coming to Slithering Into Elasticsearch!
 
    It'll make a bunch of noise and, after a few seconds, settle down.
 
-4. Visit http://localhost:9200/ in your browser. You should see a JSON document like this:
+4. Visit [http://localhost:9200/](http://localhost:9200/) in your browser. You should see a JSON document like this:
 
    ```json
 {
@@ -40,6 +40,6 @@ Thanks for coming to Slithering Into Elasticsearch!
 
 5. Install Marvel.
 
-   Marvel is an elasticsearch dashboard that includes Sense, an autocomplete environment that will save us typos during class. To install it, run `bin/plugin -i elasticsearch/marvel/latest` from the top-level elasticsearch folder. You may also have to restart elasticsearch. Then visit http://localhost:9200/_plugin/marvel/sense/index.html, and you should see a 2-pane blank-ish window. Here's [more about Marvel](https://www.elastic.co/downloads/marvel), in case you're interested.
+   Marvel is an elasticsearch dashboard that includes Sense, an autocomplete environment that will save us typos during class. To install it, run `bin/plugin -i elasticsearch/marvel/latest` from the top-level elasticsearch folder. You may also have to restart elasticsearch. Then visit [http://localhost:9200/_plugin/marvel/sense/index.html](http://localhost:9200/_plugin/marvel/sense/index.html), and you should see a 2-pane blank-ish window. Here's [more about Marvel](https://www.elastic.co/downloads/marvel), in case you're interested.
 
 You're done! See you on Thursday!
