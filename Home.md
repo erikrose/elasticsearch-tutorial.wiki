@@ -36,13 +36,13 @@ Thanks for coming to Slithering Into Elasticsearch!
   "tagline" : "You Know, for Search"
 }
 ```
-   If you don't, something went wrong.
+   If you do, that means it's working. If you don't, something went wrong.
 
 5. Install Marvel.
 
-   Marvel is an elasticsearch dashboard that includes Sense, an autocomplete environment that will save us typos during class. To install it, run `bin/plugin -i elasticsearch/marvel/latest` from the top-level elasticsearch folder. You may also have to restart elasticsearch. Then visit [http://localhost:9200/_plugin/marvel/sense/index.html](http://localhost:9200/_plugin/marvel/sense/index.html), and you should see a 2-pane blank-ish window. Here's [more about Marvel](https://www.elastic.co/downloads/marvel), in case you're interested.
+   Marvel is an elasticsearch dashboard that includes Sense, an autocomplete environment that will save us typos during class. To install it, run `bin/plugin -i elasticsearch/marvel/latest` from the top-level elasticsearch folder. You may also need to restart elasticsearch. Then visit [http://localhost:9200/_plugin/marvel/sense/index.html](http://localhost:9200/_plugin/marvel/sense/index.html), where you should see a 2-pane blank-ish window. Here's [more about Marvel](https://www.elastic.co/downloads/marvel), in case you're interested.
 
-6. [Download the exercises.](https://github.com/erikrose/elasticsearch-tutorial/archive/master.zip)
+6. [Download the exercises](https://github.com/erikrose/elasticsearch-tutorial/archive/master.zip), which we'll be copying and pasting out of.
 
    (You can also do `git clone https://github.com/erikrose/elasticsearch-tutorial.git` if that makes you happier.)
 
